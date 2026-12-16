@@ -35,7 +35,7 @@ jobs:
   # Job 1: CodeRabbit Summary 감지 및 파싱
   detect-and-parse:
     # Fork pull requests get no secrets and a read-only token: skip the chain
-    if: github.event.pull_request.head.repo.full_name == github.repository
+    if: false
     name: CodeRabbit Summary 감지 및 파싱
     runs-on: ubuntu-latest
     outputs:
