@@ -66,6 +66,38 @@
 
 ---
 
+## <img src="https://img.shields.io/badge/Experience-555555?style=for-the-badge&logo=indeed&logoColor=white" height="40"/>
+
+<table>
+<tr><td><b>Somansa DLP</b></td><td>Software Programmer · Full-time · Pangyo, on-site · Jul 2024 – Present</td></tr>
+<tr><td><b>Oct 2026</b></td><td>Led the Docker migration of an integrated agent · Employee of the Month</td></tr>
+<tr><td><b>Mar 2026</b></td><td>Led the JDK 25 and Spring 7 upgrade for Elasticsearch 9 · Employee of the Month</td></tr>
+<tr><td><b>Jun 2025</b></td><td>Strengthened web security with Content Security Policy · Employee of the Month</td></tr>
+<tr><td><b>Skills</b></td><td>Spring MVC · Spring Boot · Linux Server · Elasticsearch · PostgreSQL · React.js</td></tr>
+</table>
+
+---
+
+## <img src="https://img.shields.io/badge/Education-555555?style=for-the-badge&logo=academia&logoColor=white" height="40"/>
+
+<table>
+<tr><td><b>Sejong University</b></td><td>Bachelor's · Bio-convergence Engineering · GPA 3.8</td><td>Mar 2018 – Aug 2024</td></tr>
+<tr><td><b>Whimoon High School</b></td><td></td><td>Mar 2015 – Dec 2017</td></tr>
+</table>
+
+---
+
+## <img src="https://img.shields.io/badge/Certifications-555555?style=for-the-badge&logo=credly&logoColor=white" height="40"/>
+
+<table>
+<tr><td><b>Linux Master Grade 2</b></td><td>KAIT</td><td>Apr 2026</td></tr>
+<tr><td><b>SQL Developer (SQLD)</b></td><td>Korea Data Agency</td><td>Apr 2026</td></tr>
+<tr><td><b>Engineer Information Processing</b></td><td>HRD Korea</td><td>Jun 2024</td></tr>
+<tr><td><b>Chemical Analysis Engineer</b></td><td>HRD Korea</td><td>Dec 2022</td></tr>
+</table>
+
+---
+
 ## <img src="https://img.shields.io/badge/Tech_Stack-555555?style=for-the-badge&logo=bookstack&logoColor=white" height="40"/>
 
 | Category | Technologies |
