@@ -31,6 +31,9 @@
 
 <table>
 <tr><td><b>🥇 1st Place</b></td><td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" height="14" alt="Google"/> <b>2026 Google I/O Extended: Hack the Beat</b> · Google Developers Groups Campus Korea: Party Passport</td><td><a href="https://github.com/Twin-Fang/Hack-the-Beat"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a> <a href="https://twin-fang.github.io/Hack-the-Beat/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a> <a href="https://lnkd.in/p/gfJcFfSd"><img src="https://img.shields.io/badge/Retrospective-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a></td></tr>
+<tr><td><b>🏅 Prize</b></td><td><b>2026 Seoul Tourism Promptthon</b> · Seoul Tourism Organization: SEOULIT</td><td><a href="https://seoulit.suhsaechan.kr/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a></td></tr>
+<tr><td><b>🏅 Prize</b></td><td><b>2026 Disability Plus Technology Hackathon</b> · Korea Foundation for Persons with Disabilities: elum</td><td><a href="https://twin-fang.github.io/elum/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a> <a href="https://github.com/Twin-Fang/elum"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td></tr>
+<tr><td><b>⭐ 3× Employee of the Month</b></td><td><b>R&amp;D Center</b> · Somansa DLP</td><td></td></tr>
 </table>
 
 ---
@@ -45,6 +48,8 @@
 <tr><td><b>PickerPicker</b></td><td>Free web rhythm game played with Hangul syllables — survive 15 stages and climb the ranking</td><td><a href="https://pickerpicker.suhsaechan.kr"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a> <a href="https://github.com/PickerPicker/PickerPicker"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td></tr>
 <tr><td><b>ProjectOps</b></td><td>Template and agent skills that automate GitHub projects from issue to deploy</td><td><a href="https://cassiiopeia.github.io/projectops/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a> <a href="https://github.com/Cassiiopeia/projectops"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td></tr>
 <tr><td><b>Re: WAVE</b></td><td>Choice-driven visual novel — your decisions shape the story</td><td><a href="https://bagel.suhsaechan.kr/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a> <a href="https://github.com/bagle-ggul/Bagel-Backend"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td></tr>
+<tr><td><b>EarLocAlert</b></td><td>Quiet location-based stop alarm — vibration or earphones only, never the speaker</td><td><a href="https://play.google.com/store/apps/details?id=kr.suhsaechan.ear_loc_alert"><img src="https://img.shields.io/badge/-414141?style=flat-square&logo=googleplay&logoColor=white"/></a> <a href="https://apps.apple.com/us/app/id6755805664"><img src="https://img.shields.io/badge/-0D96F6?style=flat-square&logo=appstore&logoColor=white"/></a> <a href="https://earlocalert.suhsaechan.kr/en.html"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a> <a href="https://github.com/Cassiiopeia/EarLocAlert"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td></tr>
+<tr><td><b>BallPinShot</b></td><td>Golf swing tracer — draws the ball's flight path on your swing video, processed on your device</td><td><a href="https://cassiiopeia.github.io/ballpen-shot/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a> <a href="https://github.com/Cassiiopeia/ballpen-shot"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td></tr>
 </table>
 
 ---
@@ -57,6 +62,38 @@
 <tr><td><b>SUH-Random-Engine</b></td><td>960K-combo nickname generator · gacha system</td><td><a href="https://github.com/Cassiiopeia/suh-random-engine"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a> <a href="https://cassiiopeia.github.io/suh-random-engine/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a></td></tr>
 <tr><td><b>SUH-AIder</b></td><td>AI helper library for Spring Boot · OpenAI / Claude</td><td><a href="https://github.com/Cassiiopeia/SUH-AIder"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td></tr>
 <tr><td><b>SEJONG-Univ-Auth</b></td><td>Sejong University portal authentication for Java in three lines</td><td><a href="https://github.com/Cassiiopeia/SUH-sejong-univ-auth"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a> <a href="https://cassiiopeia.github.io/SUH-sejong-univ-auth/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a></td></tr>
+</table>
+
+---
+
+## <img src="https://img.shields.io/badge/Experience-555555?style=for-the-badge&logo=indeed&logoColor=white" height="40"/>
+
+<table>
+<tr><td><b>Somansa DLP</b></td><td>Software Programmer · Full-time · Pangyo, on-site · Jul 2024 – Present</td></tr>
+<tr><td><b>Oct 2026</b></td><td>Led the Docker migration of an integrated agent · Employee of the Month</td></tr>
+<tr><td><b>Mar 2026</b></td><td>Led the JDK 25 and Spring 7 upgrade for Elasticsearch 9 · Employee of the Month</td></tr>
+<tr><td><b>Jun 2025</b></td><td>Strengthened web security with Content Security Policy · Employee of the Month</td></tr>
+<tr><td><b>Skills</b></td><td>Spring MVC · Spring Boot · Linux Server · Elasticsearch · PostgreSQL · React.js</td></tr>
+</table>
+
+---
+
+## <img src="https://img.shields.io/badge/Education-555555?style=for-the-badge&logo=academia&logoColor=white" height="40"/>
+
+<table>
+<tr><td><b>Sejong University</b></td><td>Bachelor's · Bio-convergence Engineering · GPA 3.8</td><td>Mar 2018 – Aug 2024</td></tr>
+<tr><td><b>Whimoon High School</b></td><td></td><td>Mar 2015 – Dec 2017</td></tr>
+</table>
+
+---
+
+## <img src="https://img.shields.io/badge/Certifications-555555?style=for-the-badge&logo=credly&logoColor=white" height="40"/>
+
+<table>
+<tr><td><b>Linux Master Grade 2</b></td><td>KAIT</td><td>Apr 2026</td></tr>
+<tr><td><b>SQL Developer (SQLD)</b></td><td>Korea Data Agency</td><td>Apr 2026</td></tr>
+<tr><td><b>Engineer Information Processing</b></td><td>HRD Korea</td><td>Jun 2024</td></tr>
+<tr><td><b>Chemical Analysis Engineer</b></td><td>HRD Korea</td><td>Dec 2022</td></tr>
 </table>
 
 ---
