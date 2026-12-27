@@ -73,14 +73,6 @@
 <tr><td><b>SEJONG-Univ-Auth</b></td><td>Sejong University portal authentication for Java in three lines</td><td><a href="https://github.com/Cassiiopeia/pro-sejongpeia"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a> <a href="https://cassiiopeia.github.io/pro-sejongpeia/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a></td></tr>
 </table>
 
-<p align="center">
-<a href="https://github.com/Cassiiopeia/suh-logger"><img src="assets/modules/suh-logger.png" width="18.6%" alt="SUH-Logger" title="SUH-Logger"/></a>
-<a href="https://github.com/Cassiiopeia/suh-api-log"><img src="assets/modules/suh-api-log.png" width="18.6%" alt="SUH-API-Log" title="SUH-API-Log"/></a>
-<a href="https://github.com/Cassiiopeia/suh-random-engine"><img src="assets/modules/suh-random-engine.png" width="18.6%" alt="SUH-Random-Engine" title="SUH-Random-Engine"/></a>
-<a href="https://github.com/Cassiiopeia/SUH-AIder"><img src="assets/modules/suh-aider.png" width="18.6%" alt="SUH-AIder" title="SUH-AIder"/></a>
-<a href="https://github.com/Cassiiopeia/pro-sejongpeia"><img src="assets/modules/sejong-univ-auth.png" width="18.6%" alt="SEJONG-Univ-Auth" title="SEJONG-Univ-Auth"/></a>
-</p>
-
 ---
 
 ## <img src="https://img.shields.io/badge/Experience-555555?style=for-the-badge&logo=indeed&logoColor=white" height="40"/>
