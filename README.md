@@ -73,6 +73,14 @@
 <tr><td><b>SEJONG-Univ-Auth</b></td><td>Sejong University portal authentication for Java in three lines</td><td><a href="https://github.com/Cassiiopeia/pro-sejongpeia"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a> <a href="https://cassiiopeia.github.io/pro-sejongpeia/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlehome&logoColor=white"/></a></td></tr>
 </table>
 
+<p align="center">
+<a href="https://github.com/Cassiiopeia/suh-logger"><img src="assets/modules/suh-logger.png" width="18.6%" alt="SUH-Logger" title="SUH-Logger"/></a>
+<a href="https://github.com/Cassiiopeia/suh-api-log"><img src="assets/modules/suh-api-log.png" width="18.6%" alt="SUH-API-Log" title="SUH-API-Log"/></a>
+<a href="https://github.com/Cassiiopeia/suh-random-engine"><img src="assets/modules/suh-random-engine.png" width="18.6%" alt="SUH-Random-Engine" title="SUH-Random-Engine"/></a>
+<a href="https://github.com/Cassiiopeia/SUH-AIder"><img src="assets/modules/suh-aider.png" width="18.6%" alt="SUH-AIder" title="SUH-AIder"/></a>
+<a href="https://github.com/Cassiiopeia/pro-sejongpeia"><img src="assets/modules/sejong-univ-auth.png" width="18.6%" alt="SEJONG-Univ-Auth" title="SEJONG-Univ-Auth"/></a>
+</p>
+
 ---
 
 ## <img src="https://img.shields.io/badge/Experience-555555?style=for-the-badge&logo=indeed&logoColor=white" height="40"/>
@@ -104,6 +112,13 @@
 <tr><td><b>Engineer Information Processing</b></td><td>HRD Korea</td><td>Jun 2024</td></tr>
 <tr><td><b>Chemical Analysis Engineer</b></td><td>HRD Korea</td><td>Dec 2022</td></tr>
 </table>
+
+<p align="center">
+<a href="assets/certifications/linux-master-grade-2.jpg"><img src="assets/certifications/linux-master-grade-2.jpg" width="15.2%" alt="Linux Master Grade 2" title="Linux Master Grade 2"/></a>
+<a href="assets/certifications/sql-developer-sqld.jpg"><img src="assets/certifications/sql-developer-sqld.jpg" width="15.4%" alt="SQL Developer (SQLD)" title="SQL Developer (SQLD)"/></a>
+<a href="assets/certifications/engineer-information-processing.jpg"><img src="assets/certifications/engineer-information-processing.jpg" width="15.7%" alt="Engineer Information Processing" title="Engineer Information Processing"/></a>
+<a href="assets/certifications/chemical-analysis-engineer.jpg"><img src="assets/certifications/chemical-analysis-engineer.jpg" width="15.7%" alt="Chemical Analysis Engineer" title="Chemical Analysis Engineer"/></a>
+</p>
 
 ---
 
